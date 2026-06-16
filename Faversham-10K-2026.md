@@ -316,11 +316,12 @@ Reusable session definitions. Each week's plan references these by name.
 - [ ] Mon 8 Jun — HIIT class
 - [ ] Tue 9 Jun — Rest
 - [ ] Wed 10 Jun — **Pyramid:** 200 / 400 / 600 / 400 / 200 at 5K pace, equal-distance jog recovery + warm-up / cool-down
+  - *Unplanned: 0.00 km in 1:09:38 (— avg)*
   *Why: Gentle introduction to varied-shape sessions. Builds confidence the back half mirrors the front.*
 - [ ] Thu 11 Jun — Rest
 - [ ] Fri 12 Jun — **Easy 6 km + 4 strides** @ 5:50/km
-- [ ] Sat 13 Jun — **Parkrun: steady**, slightly harder than easy
-- [ ] Sun 14 Jun — Long run: **10 km** @ 5:45–6:15/km
+- [x] Sat 13 Jun — **Parkrun: steady**, slightly harder than easy
+- [x] Sun 14 Jun — Long run: **10 km** @ 5:45–6:15/km
 
 **Actuals**
 - Mon: / Wed: / Fri: / Sat (Parkrun): / Sun:
@@ -345,7 +346,7 @@ Reusable session definitions. Each week's plan references these by name.
 - [ ] No tightness in calves or Achilles by Sunday
 
 **Plan**
-- [ ] Mon 15 Jun — HIIT class
+- [x] Mon 15 Jun — HIIT class
 - [ ] Tue 16 Jun — Rest
 - [ ] Wed 17 Jun — **Hill repeats:** 8 × 60 seconds hard uphill, jog down for recovery + warm-up / cool-down
   *Why: Leg strength and forced good form. Cheap aerobic and neuromuscular benefit.*
