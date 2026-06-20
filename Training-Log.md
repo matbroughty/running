@@ -8,6 +8,108 @@ Append-only log. Newest entries at the top of **Sessions**. Copy the template at
 
 <!-- Add new sessions here. Newest first. -->
 
+### 2026-06-20 — Afternoon Run
+- **Type:** easy
+- **Planned:** **Parkrun: hard** — end-June checkpoint, target < 24:30
+- **Actual:** 5.10 km in 30:36
+- **Distance:** 5.10 km
+- **Total time:** 30:36
+- **Average pace:** 6:00/km
+- **Splits / reps:** 5:59/km, 6:03/km, 6:14/km, 6:10/km, 5:41/km, 4:45/km
+- **Weight (am):** 
+- **RPE (1–10):** 
+- **How it felt:**
+- **Heart rate avg / max:** 141 / 170
+- **Weather / conditions:**
+- **Notes:** very humid. Struggled. Meant to do some pace work. Didn’t
+- **Strava:** https://www.strava.com/activities/18998905803
+
+
+### 2026-06-17 — Evening Run
+- **Type:** easy
+- **Planned:** **Hill repeats:** 8 × 60 seconds hard uphill, jog down for recovery + warm-up / cool-down
+- **Actual:** 6.01 km in 38:22
+- **Distance:** 6.01 km
+- **Total time:** 38:22
+- **Average pace:** 6:23/km
+- **Splits / reps:** 6:13/km, 7:03/km, 6:00/km, 6:47/km, 6:14/km, 5:46/km, 13:09/km
+- **Weight (am):** 91.6 kg
+- **RPE (1–10):** 
+- **How it felt:**
+- **Heart rate avg / max:** 139 / 172
+- **Weather / conditions:**
+- **Notes:** meant to be 6*400 but enthusiasm low and legs ache. So slow. W91.6
+- **Strava:** https://www.strava.com/activities/18961371408
+
+
+### 2026-06-15 — Lunch HIIT
+- **Type:** HIIT
+- **Planned:** HIIT class
+- **Actual:** 0.00 km in 1:02:10
+- **Distance:** 0.00 km
+- **Total time:** 1:02:10
+- **Average pace:** —
+- **Splits / reps:** 
+- **Weight (am):** 
+- **RPE (1–10):** 7
+- **How it felt:**
+- **Heart rate avg / max:** 126 / 168
+- **Weather / conditions:**
+- **Notes:** effort quite hard. 3 days in a row of running and this
+- **Strava:** https://www.strava.com/activities/18928324146
+
+
+### 2026-06-14 — Afternoon Run
+- **Type:** easy
+- **Planned:** Long run: **10 km** @ 5:45–6:15/km
+- **Actual:** 8.01 km in 49:11
+- **Distance:** 8.01 km
+- **Total time:** 49:11
+- **Average pace:** 6:08/km
+- **Splits / reps:** 6:01/km, 5:51/km, 6:17/km, 6:04/km, 6:31/km, 6:25/km, 6:15/km, 5:37/km, 10:00/km
+- **Weight (am):** 
+- **RPE (1–10):** 
+- **How it felt:**
+- **Heart rate avg / max:** 150 / 168
+- **Weather / conditions:**
+- **Notes:** slow and easy(ish). Humid
+- **Strava:** https://www.strava.com/activities/18919837306
+
+
+### 2026-06-13 — Afternoon Run
+- **Type:** easy
+- **Planned:** **Parkrun: steady**, slightly harder than easy
+- **Actual:** 5.19 km in 31:26
+- **Distance:** 5.19 km
+- **Total time:** 31:26
+- **Average pace:** 6:04/km
+- **Splits / reps:** 6:04/km, 6:04/km, 6:20/km, 6:10/km, 5:48/km, 5:31/km
+- **Weight (am):** 
+- **RPE (1–10):** 
+- **How it felt:**
+- **Heart rate avg / max:** 150 / 179
+- **Weather / conditions:**
+- **Notes:** slow and easy.
+- **Strava:** https://www.strava.com/activities/18903733849
+
+
+### 2026-06-10 — Evening HIIT
+- **Type:** HIIT
+- **Planned:** **Pyramid:** 200 / 400 / 600 / 400 / 200 at 5K pace, equal-distance jog recovery + warm-up / cool-down
+- **Actual:** 0.00 km in 1:09:38
+- **Distance:** 0.00 km
+- **Total time:** 1:09:38
+- **Average pace:** —
+- **Splits / reps:** 
+- **Weight (am):** 
+- **RPE (1–10):** 
+- **How it felt:**
+- **Heart rate avg / max:** 128 / 175
+- **Weather / conditions:**
+- **Notes:** damp HiiT class after some kinda virus/overdoing it weekend!
+- **Strava:** https://www.strava.com/activities/18869217377
+
+
 ### 2026-06-03 — Evening Strides
 - **Type:** easy
 - **Planned:** **6 × 400 m** at 5K pace (~1:48), 200 m jog recovery + 1.5 km warm-up / cool-down
@@ -71,6 +173,7 @@ Effort key: `easy` / `steady` / `hard` / `race-pace rehearsal` / `fast (PR attem
 
 | Date         | Weight | Notes      |
 | ------------ | ------ | ---------- |
+| 17 Jun 2026  | 91.6kg | (auto from Strava) |
 | 3 Jun 2026  | 92.0kg | (auto from Strava) |
 | 1 Jun 2026  | 93.8kg | (auto from Strava) |
 | 31 May 2026  | 94.3kg | First weigh-in, pre 8 km kickoff run (14 st 12 lb) |
